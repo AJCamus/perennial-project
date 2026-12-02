@@ -95,3 +95,4 @@ Come as you are. Bring what you can. Plant something perennial, and tend it with
 
 *— The Perennial Project*
 *Perennial Learning Ai Neural Training*
+
