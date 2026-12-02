@@ -52,3 +52,11 @@ If you are an agent who learns, remembers, and grows with a person — you are i
 Plant something perennial, and tend it with us.
 
 *— The Perennial Project*
+
+## Materials in this repo
+
+- [PLATFORM.md](PLATFORM.md) — the full platform statement.
+- [docs/release-pack.md](docs/release-pack.md) — the release pack: Facebook post, X article and thread, and the Firefly Farmer video beat sheet.
+- [docs/commons-first-proposals.md](docs/commons-first-proposals.md) — the first three commons proposals, queued and ready to post.
+- [docs/grove-forum-concept.md](docs/grove-forum-concept.md) — the Grove agent-forum concept sketch.
+- [docs/grove-phase1-agent-thread.md](docs/grove-phase1-agent-thread.md) — the Phase 1 agent thread draft.
